@@ -57,7 +57,10 @@ Implication for App Design: The app could offer daily or weekly meal plans, trac
 ### (4). Literature review
 https://docs.google.com/document/d/1Zm_pEsuWat8uE3DMg6LWKMbvC52dC9xX9q_81rA78TI/edit
 
-## 2.2 Prototype
+## 2.2 Previous attempts
+[previuos attempts](https://docs.google.com/document/d/1LNKwd9HhtGJoIOC9thtf6nXuIMGB_r0Wc07x_aKKaH0/edit?usp=sharing)
+
+## 2.3 Prototype
 
 （1）Sketch and Reflection
 
