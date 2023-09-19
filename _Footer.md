@@ -106,5 +106,8 @@ The ordering page displays the ingredients, weight, price and payment method of 
 
 ![](https://github.com/UQdeco3500/Starfield-/blob/main/Medium%20fidelity%20prototype.png)
 
+(3).High fidelity prototype
+
+
 # 3. Stand-Up Two
 # 4. Design Process
