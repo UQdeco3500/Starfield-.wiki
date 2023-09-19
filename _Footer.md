@@ -80,7 +80,7 @@ The design of the prototype relies on the support of various research methods; b
 
 **Lack of social elements**
 
-The design doesn't show good social elements, which makes the app lack community interaction, so the team will be adding social features in the future to enhance interaction between users.
+The design doesn't show good social elements, which makes the app lack community interaction, so the team will be adding social features in the future to enhance interaction between users. So I added a social element to the app, where users can "like" their favorite foods and other users can see how much they like the food and give them a reference.
 
 ![](https://github.com/UQdeco3500/Starfield-/blob/main/Sketc3.0.png)
 
