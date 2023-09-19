@@ -62,7 +62,7 @@ In the original design, I put dairy as an example in the user's diet balance lis
 
 The design of the prototype relies on the support of various research methods; before designing the prototype, we did not conduct comprehensive research and study, which means that we did not understand the needs and pain points of the users. The team should identify design opportunities by digging deeper into the pain points of the target population through targeted observations, questionnaires, and interviews; the application's functionality should be such that it can effectively address the users' needs. Therefore, the team must uncover design opportunities by digging into the users' needs and pain points through adequate support (questionnaires and interviews).
 
-![](https://github.com/UQdeco3500/Starfield-/blob/main/Sketch%201.0.jpeg)
+https://github.com/UQdeco3500/Starfield-/blob/main/Sketch%201.0.png
 
 
 
