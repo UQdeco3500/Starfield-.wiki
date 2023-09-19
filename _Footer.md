@@ -80,7 +80,8 @@ The design of the prototype relies on the support of various research methods; b
 
 The design doesn't show good social elements, which makes the app lack community interaction, so the team will be adding social features in the future to enhance interaction between users.
 
-![](https://github.com/UQdeco3500/Starfield-/blob/main/Sketch%201.0.png)
+![](https://github.com/UQdeco3500/Starfield-/blob/main/Sketch2.0.jpg)
+
 
 (2)Medium fidelity prototype
 
