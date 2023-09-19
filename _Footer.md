@@ -18,7 +18,7 @@ People usually want to choose food or make diet plans based on some guidance pri
 ## 2.1 Research Methods
 ### (1). Observation
 ### (2). Interviews
-https://github.com/UQdeco3500/Starfield-.wiki.git
+https://github.com/UQdeco3500/Starfield-.wiki
 ### (3). questionnaire
 Based on the results from 3 collected surveys, here's a summarized analysis:
 
