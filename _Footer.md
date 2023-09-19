@@ -6,6 +6,7 @@ Presentation slide Link: https://www.canva.com/design/DAFs0i-r_9g/ISdSNruFL95GfY
 ## Ethical concern:
 
 ### (1)Information leaking
+The application needs to read some of the user's private information, including physical data, occupation, and hours worked, which can help the system analyze it to quickly customize the food structure for the user. Some hackers have the opportunity to access or steal users' personal data. As a result, information leakage may lead to privacy violations and potential physical safety risks for users. In addition, the application may require users to share location information to provide specific services, and misuse or leakage of location information data can compromise user safety.
 
 ### (2)Data collected without permission
 Unauthorized collection of information may arise because some users do not want their information collected by software without their knowledge. This information is either popular or extremely private. Once this information is collected without permission, it may affect the user's mental health and social reputation, lead to a decrease in trust in the software, and bring problems to illegal information collectors. Legal Risks and Liabilities. Therefore, it is very important to inform users of detailed information collection and use rules within the software and inform users of the necessary permissions involved in the software. Only when users are informed of the scope and conditions of information collection can users use the software with confidence.
