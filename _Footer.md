@@ -1,4 +1,16 @@
 # 1. Design Proposal
+Presentation slide Link:
+
+Feedback:
+
+Ethical concern:
+
+(1)Information leaking
+
+(2)Data collected without permission
+
+(3)Mistake information leading
+
 # 2. Stand-up one
 ## 2.1 Research Methods
 ### (1). Observation
