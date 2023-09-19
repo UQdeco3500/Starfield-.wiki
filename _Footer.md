@@ -41,7 +41,8 @@ Implication for App Design: The app could offer daily or weekly meal plans, trac
 
 ## 2.2 Prototype
 （1）Sketch and Reflection
-![image](https://github.com/UQdeco3500/Starfield-/assets/143376660/6d47dd26-ae35-44d4-8df7-64f2114ca523)
+![image](https://github.com/UQdeco3500/Starfield-/assets/143376660/dc4fe54d-85ac-4fce-90f1-7ab3a1fc9500)
+
 
 
 
