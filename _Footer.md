@@ -72,7 +72,7 @@ The prototype is designed to help users understand health and change their habit
 
 **Preferences were not taken into account**
 
-In the original design, I put dairy as an example in the user's diet balance list. While dairy is a healthy drink, it does not apply to everyone; some are lactose intolerant, and some have food allergies. I did not consider special population needs in my design. Therefore, the environment should be designed to give users options and features to fulfill their special needs. We will add a filtering feature where users can filter out disliked foods that will not appear in future recommendations.
+In the original design, I put dairy as an example in the user's diet balance list. While dairy is a healthy drink, it does not apply to everyone; some are lactose intolerant, and some have food allergies. I did not consider special population needs in my design.  Therefore, the design should provide users with options and features to meet their specific needs. We will add a filtering feature where users can filter out disliked foods that will not appear in future recommendations.
 
 **Lack of data and research support**
 
