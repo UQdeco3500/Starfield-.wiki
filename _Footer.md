@@ -13,7 +13,7 @@ Unauthorized collection of information may arise because some users do not want 
 ### (3)Mistake information leading
 People usually want to choose food or make diet plans based on some guidance principles. Suppose a diet health app provides wrong information or suggestions. In that case, users may mistakenly think that certain unhealthy foods are beneficial to them, or mistakenly avoid some beneficial foods. For example, it is wrongly promoted that a particular food contains a large amount of antioxidants, and the user may take a lot of intake and ignore that it may have too much sugar or calories simultaneously. In the long run, such diet misleading may lead to adverse eating habits for users, adversely affecting their overall health. As an essential part of daily life, diet, once the habit is forming, you need to pay more significant effort and time to make corrections. When a healthy diet guide provides the wrong dietary advice, the most direct impact is potential risks to users' health. For example, a user with weight loss may consume too many calories due to misleading calories, causing the weight loss plan to be blocked or even weight gain. In addition, for those who have specific health problems, such as diabetic patients or patients with cardiovascular disease, wrong dietary suggestions may increase their condition. Some people may be allergic to certain food ingredients. If the APP error indicates that a particular product does not contain these ingredients, these users may have allergic reactions after intake and even threaten life.
 
-# 2. Stand-up one
+# 2. Stand-up One
 ## 2.1 Research Methods
 ### (1). Observation
 ### (2). Interviews
