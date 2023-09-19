@@ -1,4 +1,4 @@
-## INTERVIEW TRANSCRIPT:
+## Interview transcript:
 Participant B
 
 ANQI LIAO: 
