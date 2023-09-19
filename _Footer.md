@@ -41,6 +41,7 @@ Implication for App Design: The app could offer daily or weekly meal plans, trac
 
 ## 2.2 Prototype
 （1）Sketch and Reflection
+
 Through the presentations and feedback from the tutors we reflected on the problems with the design. The prototype sketches were not professional or usable, and the team failed to consider several points in the design.
 
 **The target demographic was too broad**
