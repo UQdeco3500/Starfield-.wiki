@@ -56,6 +56,7 @@ User Pain Point: Even if some workers have a vague or precise understanding of h
 Implication for App Design: The app could offer daily or weekly meal plans, track workers' progress, and provide guidance and educational content on refining dietary habits.
 ### (4). Literature review
 https://docs.google.com/document/d/1Zm_pEsuWat8uE3DMg6LWKMbvC52dC9xX9q_81rA78TI/edit
+The literature review revealed that diet is critical to the health of construction workers. The nature of construction workers' work often requires them to work outdoors for long periods of time and perform intense physical labour, which makes their energy consumption much higher than that of the general population. As a result, they need to consume enough nutrients to meet their body's needs, ensure good health and maintain work efficiency.
 
 ## 2.2 Previous attempts
 Two similar software found[Here](https://docs.google.com/document/d/1LNKwd9HhtGJoIOC9thtf6nXuIMGB_r0Wc07x_aKKaH0/edit?usp=sharing)
