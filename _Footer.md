@@ -42,12 +42,16 @@ Implication for App Design: The app could offer daily or weekly meal plans, trac
 ## 2.2 Prototype
 （1）Sketch and Reflection
 Through the presentations and feedback from the tutors we reflected on the problems with the design. The prototype sketches were not professional or usable, and the team failed to consider several points in the design.
+
 **The target demographic was too broad**
 The team was targeting manual workers, which meant that the app needed to be designed around the needs of manual workers. However, the original prototype was suitable for anyone who wanted to get healthy and lacked focus. Therefore, the team needed to narrow down the target demographic, as "blue-collar workers" were too broad.
+
 **Low utility**
 The prototype is designed to help users understand health and change their habits. First, the purpose of changing health habits is hollow, and the team should have tried to address a specific detailed area rather than the broad scope of health. In addition, the app does not effectively address the user's needs because most people do understand which foods are healthy and which are unhealthy; they lack self-control. As a result, a guided app only produces significant results. Therefore, we must focus our design opportunities on specific problems, identify pain points, and find design opportunities by researching user populations.
+
 **Preferences were not taken into account**
 In the original design, I put dairy as an example in the user's diet balance list. While dairy is a healthy drink, it does not apply to everyone; some are lactose intolerant, and some have food allergies. I did not consider special population needs in my design. Therefore, the environment should be designed to give users options and features to fulfill their special needs.
+
 **Lack of data and research support**
 The design of the prototype relies on the support of various research methods; before designing the prototype, we did not conduct comprehensive research and study, which means that we did not understand the needs and pain points of the users. The team should identify design opportunities by digging deeper into the pain points of the target population through targeted observations, questionnaires, and interviews; the application's functionality should be such that it can effectively address the users' needs. Therefore, the team must uncover design opportunities by digging into the users' needs and pain points through adequate support (questionnaires and interviews).
 
