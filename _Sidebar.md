@@ -1,6 +1,6 @@
 # [1. Design proposal](https://github.com/UQdeco3500/Starfield-/wiki#1-design-proposal)
 
-# 2. Stand-up one
+[2. Stand-up one](https://github.com/UQdeco3500/Starfield-/wiki#2-stand-up-one)
 
 ## 2.1 Research Methods
 
