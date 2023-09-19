@@ -107,6 +107,7 @@ The ordering page displays the ingredients, weight, price and payment method of 
 ![](https://github.com/UQdeco3500/Starfield-/blob/main/Medium%20fidelity%20prototype.png)
 
 (3).High fidelity prototype
+
 [High fidelity prototype](https://www.figma.com/proto/5kZ5GUSsLiUebwwOCuTk4X/Untitled?page-id=0%3A1&type=design&node-id=21-212&viewport=-493%2C-328%2C0.39&t=KOQAICG0GKxd54Oy-1&scaling=scale-down&starting-point-node-id=16%3A2&mode=design)
 
 # 3. Stand-Up Two
