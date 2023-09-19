@@ -86,7 +86,7 @@ The system analyzes the information filled in by the user and will recommend foo
 
 The ordering page displays the ingredients, weight, price and payment method of the food, and the user can adjust the pickup location and time, or use location to automatically obtain the nearest kitchen location (Figure 6). Users who successfully place an order can see the progress of food preparation and pickup location on the current page.
 
-
+![](https://github.com/UQdeco3500/Starfield-/blob/main/Medium%20fidelity%20prototype.png)
 
 # 3. Stand-Up Two
 # 4. Design Process
