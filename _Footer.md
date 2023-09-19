@@ -22,7 +22,7 @@ https://github.com/UQdeco3500/Starfield-.wiki.git
 ### (3). questionnaire
 Based on the results from 3 collected surveys, here's a summarized analysis:
 
-1. Problem Area: Work Intensity and Energy Needs
+**1. Problem Area: Work Intensity and Energy Needs**
 
 Insight: Different construction workers have varying energy and nutritional requirements depending on their job intensity.
 
@@ -30,7 +30,7 @@ User Pain Point: Workers need to choose the appropriate food tailored to their s
 
 Implication for App Design: The app could offer personalized dietary recommendations based on a user's profession and work intensity.
 
-2. Problem Area: Balancing Convenience with Health
+**2. Problem Area: Balancing Convenience with Health**
 
 Insight: Due to tight schedules or job site constraints, workers might lean towards fast food or other convenient meal options.
 
@@ -38,7 +38,7 @@ User Pain Point: While workers wish to eat healthier, the quick and handy choice
 
 Implication for App Design: Our project could assist construction workers in achieving a balance between convenience and health by offering quick, straightforward, and balanced meal ideas, and potentially guiding them to nearby healthy eating spots.
 
-3. Problem Area: The Relationship Between Food and Work Efficiency
+**3. Problem Area: The Relationship Between Food and Work Efficiency**
 
 Insight: Workers have a clear understanding of how food impacts their work performance.
 
@@ -46,7 +46,7 @@ User Pain Point: Foods that offer high energy and efficient absorption allow the
 
 Implication for App Design: The app could provide food suggestions based on workers' needs, aiding them in maintaining energy and concentration.
 
-4. problem Area: Self-awareness of Dietary Habits and Desire for Improvement
+**4. problem Area: Self-awareness of Dietary Habits and Desire for Improvement**
 
 Insight: Construction workers have a reasonable awareness of their current dietary habits and seek guidance for improvement.
 
