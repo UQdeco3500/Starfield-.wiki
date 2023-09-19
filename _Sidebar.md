@@ -1,9 +1,17 @@
 1. Design Proposal
+
 2. Stand-up one
+
 2.1 Research Methods
+
 (1). Observation
+
 (2). Interviews
+
 (3). questionnaire
+
 2.2 Prototype
+
 3. Stand-Up Two
+
 4. Design Process
