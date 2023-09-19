@@ -8,8 +8,8 @@
 ### (2). Interviews
 ### (3). questionnaire
 ### (4). Literature review
-## 2.2 Prototype
-## 2.3 Previous attempts
+## 2.2 Previous attempts
+## 2.3 Prototype
 
 # 3. Stand-Up Two
 
