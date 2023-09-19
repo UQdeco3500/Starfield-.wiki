@@ -40,5 +40,5 @@ User Pain Point: Even if some workers have a vague or precise understanding of h
 Implication for App Design: The app could offer daily or weekly meal plans, track workers' progress, and provide guidance and educational content on refining dietary habits.
 
 ## 4. Prototype
-## 3. Stand-Up Two
+# 3. Stand-Up Two
 # 4. Design Process
