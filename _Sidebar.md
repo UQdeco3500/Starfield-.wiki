@@ -4,10 +4,10 @@
 
 ## [2.1 Research Methods](https://github.com/UQdeco3500/Starfield-/wiki#2.1-Research-Methods)
 
-### (1). Observation
-### (2). Interviews
-### (3). questionnaire
-### (4). Literature review
+### [(1). Observation](https://github.com/UQdeco3500/Starfield-/wiki#1-observation)
+### [(2). Interviews](https://github.com/UQdeco3500/Starfield-/wiki#1-Interviews)
+### [(3). questionnaire](https://github.com/UQdeco3500/Starfield-/wiki#1-questionnaire)
+### [(4). Literature review](https://github.com/UQdeco3500/Starfield-/wiki#1-Literature-review)
 ## [2.2 Previous attempts](https://github.com/UQdeco3500/Starfield-/wiki#2.2-Previous-attempts)
 ## [2.3 Prototype](https://github.com/UQdeco3500/Starfield-/wiki#2.3-Prototype)
 
