@@ -17,6 +17,7 @@ People usually want to choose food or make diet plans based on some guidance pri
 # 2. Stand-up One
 ## 2.1 Research Methods
 ### (1). Observation
+[observation result](https://docs.google.com/document/d/1KDHs3e4W40EwNhKoeRBbLH6K8R6AQgGtEYfNEDLekKY/edit?usp=sharing)
 ### (2). Interviews
 https://github.com/UQdeco3500/Starfield-/wiki/Interview
 ### (3). questionnaire
