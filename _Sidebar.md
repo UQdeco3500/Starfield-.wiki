@@ -11,6 +11,6 @@
 ## 2.2 Previous attempts
 ## 2.3 Prototype
 
-# 3. Stand-Up Two
+# [3. Stand-up Two](https://github.com/UQdeco3500/Starfield-/wiki#3-Stand-up-Two)
 
-# 4. Design Process
+# [4. Design Process](https://github.com/UQdeco3500/Starfield-/wiki#4-Design-Process)
