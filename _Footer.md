@@ -54,6 +54,7 @@ User Pain Point: Even if some workers have a vague or precise understanding of h
 
 Implication for App Design: The app could offer daily or weekly meal plans, track workers' progress, and provide guidance and educational content on refining dietary habits.
 ### (4). Literature review
+https://docs.google.com/document/d/1Zm_pEsuWat8uE3DMg6LWKMbvC52dC9xX9q_81rA78TI/edit
 
 ## 2.2 Prototype
 
