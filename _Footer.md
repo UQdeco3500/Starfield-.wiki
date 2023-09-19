@@ -66,6 +66,25 @@ The design of the prototype relies on the support of various research methods; b
 
 (2)Medium fidelity prototype
 
+**Login & Register**
+
+The app is designed to provide quick access to nutrition for Brisbane workers in the construction engineering category. First time users need to register with their cell phone number and users need to fill in personal information including height and weight. (Figure 1).
+
+**Choosing a profession**
+
+First time users are required to fill out a few simple steps as a way to customize their exclusive food combinations. The first step requires users to fill in their specific occupation, which includes road builders, railroad builders, plumbers, carpenters, mechanics, and plasterers. The occupations were used to understand the range of physical exertion of the user (Figure 2).
+
+**Selection of working hours and abstinence**
+
+In order to further understand the user's work consumption, the second step requires the user to provide the working hours in the morning and in the afternoon, which can be modified at any time (Figure 3). In addition, the user is asked to select the foods to avoid, and the selected foods will not appear in future recommendations (Figure 4).
+
+**Getting Food**
+
+The system analyzes the information filled in by the user and will recommend food combinations that are suitable for the user, including the control of food composition and dietary balance. The system will recommend four types of food at a time, users can use the "Refresh" button below to refresh the menu to get other combinations of food. Users can also judge the suitability of the food combinations by their favorite level, which will be displayed in the form of the number of hearts, and the number of hearts will be increased by one when other users place an order (Figure 5).
+
+**Ordering**
+
+The ordering page displays the ingredients, weight, price and payment method of the food, and the user can adjust the pickup location and time, or use location to automatically obtain the nearest kitchen location (Figure 6). Users who successfully place an order can see the progress of food preparation and pickup location on the current page.
 
 
 
