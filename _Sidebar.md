@@ -1,4 +1,4 @@
-# 1. Design Proposal
+# 1.  Design proposal
 
 # 2. Stand-up one
 
