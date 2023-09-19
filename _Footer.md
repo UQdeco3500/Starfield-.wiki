@@ -38,7 +38,7 @@ Insight: Construction workers have a reasonable awareness of their current dieta
 User Pain Point: Even if some workers have a vague or precise understanding of healthy eating, they might not know where to start or how to maintain it. The plethora of information available through various channels might be overwhelming, and discerning any immediate health improvements or deteriorations can be challenging.
 
 Implication for App Design: The app could offer daily or weekly meal plans, track workers' progress, and provide guidance and educational content on refining dietary habits.
-### (4). literature review
+### (4). Literature review
 
 ## 2.2 Prototype
 
