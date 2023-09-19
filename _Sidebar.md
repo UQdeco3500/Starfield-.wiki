@@ -1,4 +1,4 @@
-# 1.  Design proposal
+# [1. Design proposal](https://github.com/UQdeco3500/Starfield-/wiki#1-design-proposal)
 
 # 2. Stand-up one
 
