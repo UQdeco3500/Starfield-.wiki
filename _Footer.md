@@ -64,15 +64,15 @@ Through the presentations and feedback from the tutors we reflected on the probl
 
 **The target demographic was too broad**
 
-The team was targeting manual workers, which meant that the app needed to be designed around the needs of manual workers. However, the original prototype was suitable for anyone who wanted to get healthy and lacked focus. Therefore, the team needed to narrow down the target demographic, as "blue-collar workers" were too broad.
+The team was targeting manual workers, which meant that the app needed to be designed around the needs of manual workers. However, the original prototype was suitable for anyone who wanted to get healthy and lacked focus. Therefore, the team needed to narrow down the target demographic, as "blue-collar workers" were too broad. Through surveys, observations and interviews, the team targeted construction workers, who perform intense physical labor; work in fixed locations; usually choose unhealthy fast food for lunch and dinner; and eat in restricted locations;
 
 **Low utility**
 
-The prototype is designed to help users understand health and change their habits. First, the purpose of changing health habits is hollow, and the team should have tried to address a specific detailed area rather than the broad scope of health. In addition, the app does not effectively address the user's needs because most people do understand which foods are healthy and which are unhealthy; they lack self-control. As a result, a guided app only produces significant results. Therefore, we must focus our design opportunities on specific problems, identify pain points, and find design opportunities by researching user populations.
+The prototype is designed to help users understand health and change their habits. First, the purpose of changing health habits is hollow, and the team should have tried to address a specific detailed area rather than the broad scope of health. In addition, the app does not effectively address the user's needs because most people do understand which foods are healthy and which are unhealthy; they lack self-control. As a result, a guided app only produces significant results. Therefore, we must focus our design opportunities on specific problems, identify pain points, and find design opportunities by researching user populations. We found that workers are not able to choose healthy food quickly, they don't have time to look for food in their neighborhood and usually choose unhealthy fast food like KFC McDonald's. Therefore, the design opportunity is to help workers to be able to find healthy food in a short period of time.
 
 **Preferences were not taken into account**
 
-In the original design, I put dairy as an example in the user's diet balance list. While dairy is a healthy drink, it does not apply to everyone; some are lactose intolerant, and some have food allergies. I did not consider special population needs in my design. Therefore, the environment should be designed to give users options and features to fulfill their special needs.
+In the original design, I put dairy as an example in the user's diet balance list. While dairy is a healthy drink, it does not apply to everyone; some are lactose intolerant, and some have food allergies. I did not consider special population needs in my design. Therefore, the environment should be designed to give users options and features to fulfill their special needs. We will add a filtering feature where users can filter out disliked foods that will not appear in future recommendations.
 
 **Lack of data and research support**
 
