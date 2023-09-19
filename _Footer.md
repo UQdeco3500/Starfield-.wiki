@@ -1,10 +1,10 @@
 # 1. Design Proposal
 # 2. Stand-up one
 ## 2.1 Research Methods
-### 1. Observation
-### 2. Interviews
+### (1). Observation
+### (2). Interviews
 https://github.com/UQdeco3500/Starfield-.wiki.git
-### 3. questionnaire
+### (3). questionnaire
 Based on the results from 3 collected surveys, here's a summarized analysis:
 
 1. Problem Area: Work Intensity and Energy Needs
@@ -39,6 +39,6 @@ User Pain Point: Even if some workers have a vague or precise understanding of h
 
 Implication for App Design: The app could offer daily or weekly meal plans, track workers' progress, and provide guidance and educational content on refining dietary habits.
 
-## 4. Prototype
+## 2.2 Prototype
 # 3. Stand-Up Two
 # 4. Design Process
