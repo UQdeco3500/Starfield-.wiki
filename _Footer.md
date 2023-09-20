@@ -23,6 +23,8 @@ People usually want to choose food or make diet plans based on some guidance pri
 https://github.com/UQdeco3500/Starfield-/wiki/Interview
 ### (3). questionnaire
 Based on the results from 3 collected surveys, here's a summarized analysis:
+Survey template Link: https://docs.google.com/document/d/18zjIh-WdyqopkFDbQqLWcahEbBwSJeUKefclp8WBmIQ/edit?usp=sharing
+Survey results Link: https://docs.google.com/document/d/1PpKmrT5j5MLM56pn_psUe0Q1svArLbsSgEWvdKnUGQU/edit?usp=sharing
 
 **1. Problem Area: Work Intensity and Energy Needs**
 
