@@ -1,5 +1,10 @@
 ## 3.1 Feedback
-11111
+Reflection from stand-up one：
+
+* With a more refined target audience, your team is able to create an app that is both more targeted and more distinct compared to similar products in the same category.
+
+* In terms of its functionality, the application lacks distinctiveness. (From a user perspective: Why should I use your app instead of other similar apps?)
+
 
 ## 3.2 Observation method
 ### 3.2.1 Abstracts
