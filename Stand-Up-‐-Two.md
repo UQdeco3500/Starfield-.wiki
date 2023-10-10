@@ -24,18 +24,19 @@ After three days of observation, we found that the construction workers in Brisb
 Questionnaire 2 link:         https://docs.google.com/document/d/178OqB_iaGiPVYSksqZTW0SFpVYtvlydRg7dlK62vR5E/edit?usp=sharing.
 
 Questionnaire 2 results link  https://docs.google.com/spreadsheets/d/10GUOGmozT7eJbR79pwV_CzdjftlrVV6K-o-84cHda4M/edit?usp=sharing.
-According to observation results, the new questionnaire focuses on the construction workers working in urban areas (Brisbane City). Due to the 2032 Olympic Games in Brisbane, We can find many construction places around the city.
+
+According to observation results, the new questionnaire focuses on the construction workers working in urban areas (Brisbane City). Due to the 2032 Olympic Games in Brisbane, We can find many construction places around the city that make it easier to find questionnaire samples. 
 
 **User issues:**
 Fixed Work Location and Timing: 90% of respondents work at fixed locations and times, which may mean they have limited flexibility in their daily dietary choices.
 
-**Excessive Sugar Intake:** Approximately 75% of respondents consume more than three servings of sweets/beverages daily. This is a clearly unhealthy dietary behaviour, especially for pre-diabetic patients.
+**Excessive Sugar Intake:** Approximately 75% of respondents consume more than three servings of sweets/beverages daily. This is an unhealthy dietary behaviour, especially for pre-diabetic patients.
 
 **Understanding of Healthy Eating:** 30% of the respondents have some knowledge about healthy eating, but 70% either have inadequate knowledge or none at all. This indicates a need for education and dissemination of information.
 
 **Presence of Diabetic Workers:** A small percentage of construction workers are diabetic. Our survey indicates that these users are in the early stages of diabetes. Hence, there's an opportunity to understand their issues and how to assist them deeply.
 
-**Willingness to Change Diet:** Despite many having unhealthy eating habits, only 30% expressed the desire to change. This might mean they're either unaware of how their dietary habits affect their health or can't find an appropriate method or motivation to change.
+**Willingness to Change Diet:** Despite many having unhealthy eating habits, only 30% expressed the desire to change. This might mean they're unaware of how their dietary habits affect their health or can't find an appropriate method or motivation to change.
 
 **Insights:**
 **Healthy Eating Education:** There's a significant opportunity and demand to educate workers about healthy eating. It's essential to help them understand the importance of a balanced diet and the risks of excessive sugar intake.
