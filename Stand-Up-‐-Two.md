@@ -107,16 +107,22 @@ I think there is a lack of personalisation for the user to recommend some foods 
 * Confused about sugar alerts
 
 **Interview**
+
 How was your first experience with the app?
 Experience was okay
+
 Did you experience any difficulties in using the app? Please describe the difficulties.
 I'm a vegetarian, so I spend much time choosing foods
+
 What important features or content do you feel is missing?
 Missing an option for religion or personal eating habits, missing the option to avoid food.
+
 Do you think this app is of real value to you?
 Yes, because it helps me monitor my sugar intake.
+
 Do you think you will stick with the app? Why or why not?
 Yes, because diet impacts diabetes and I can see how much sugar is in my food so I can control my diabetes.
+
 What do you think needs to be improved?
 The visualisation of the sugar values needs to be more explicit. Some visuals could be added.
 
@@ -128,16 +134,22 @@ The visualisation of the sugar values needs to be more explicit. Some visuals co
 * Going back to the map from the cart to relocate required clicking all the way back to the previous page.
 
 **Interview**
+
 How was your first experience with the app?
 Average experience
+
 Did you experience any difficulties in using the app? Please describe the difficulties
 It took me a long time to go back to the map from the shopping cart, and the only way to jump pages was to go back to the previous page.
+
 What important features or content do you feel is missing?
 Some knowledge about sugar intake and diabetic contraindications is missing.
+
 Do you think this app is of real value to you?
 Not really at the moment
+
 Do you think you will stick with the app? Why or why not?
 Not at the moment, because I am afraid to choose this food due to my lack of knowledge about diabetes and diet.
+
 What do you think needs to be improved?
 Considering the long-term use of the app also needs to consider how to incentivise the user to use it rather than simply presenting it actively.
 
