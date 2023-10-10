@@ -21,7 +21,30 @@ After three days of observation, we found that the construction workers in Brisb
 ![Observation IMG](https://github.com/UQdeco3500/Starfield-/blob/main/Observation%20photos.png)
 
 ## 3.3 Questionnaire 
-New questionnaire link: https://docs.google.com/document/d/178OqB_iaGiPVYSksqZTW0SFpVYtvlydRg7dlK62vR5E/edit?usp=sharing
+Questionaire 2 link:         https://docs.google.com/document/d/178OqB_iaGiPVYSksqZTW0SFpVYtvlydRg7dlK62vR5E/edit?usp=sharing
+Questionaire 2 results link  https://docs.google.com/spreadsheets/d/10GUOGmozT7eJbR79pwV_CzdjftlrVV6K-o-84cHda4M/edit?usp=sharing
+Issues and User Pain Points:
+Fixed Work Location and Timing: 90% of respondents work at fixed locations and times, which may mean they have limited flexibility in their daily dietary choices.
+
+**Excessive Sugar Intake:** Approximately 75% of respondents consume more than 3 servings of sweets/beverages daily. This is a clear unhealthy dietary behavior, especially for those in the pre-diabetic stage.
+
+**Understanding of Healthy Eating:** 30% of the respondents have some knowledge about healthy eating, but 70% either have inadequate knowledge or none at all. This indicates a need for education and dissemination of information.
+
+**Presence of Diabetic Workers:** There's a small percentage of construction workers who are diabetic. Our survey indicates that these users are in the early stages of diabetes, hence there's an opportunity to deeply understand their issues and how to assist them.
+
+**Willingness to Change Diet:** Despite many having unhealthy eating habits, only 30% expressed the desire to change. This might mean they're either unaware of how their dietary habits affect their health, or they can't find an appropriate method or motivation to change.
+
+**Insights:**
+**Healthy Eating Education:** There's a significant opportunity and demand to educate workers about healthy eating. It's essential to help them understand the importance of a balanced diet and the risks of excessive sugar intake.
+
+**Provide Healthy Food Options:** Considering most respondents work at fixed locations and timings, offering them healthy, convenient, and reasonably priced food options would be valuable.
+
+**Motivation and Encouragement:** Encouraging and motivating workers to change their dietary habits, such as offering discounts on healthy foods or hosting healthy eating challenges can be effective.
+
+**Tracking and Feedback:** Designing app features to help workers track their eating habits, providing real-time feedback and recommendations can enhance their awareness about healthy eating.
+
+**Focus on Special Needs:** With 3 respondents in the pre-diabetic stage, there's a need for specific dietary advice and monitoring functions to help this group prevent further progression of diabetes.
+
 
 ## 3.4 Interview
 
