@@ -18,6 +18,8 @@ Conducted three days of observation, including behavior, work status, interactio
 ### 3.2.4 Analysis
 After three days of observation, we found that the construction workers in Brisbane city performed intense physical labor for long periods. Due to the high physical expenditure, they often showed a state of fatigue. In addition, due to **shorter breaks**, they choose to eat at the nearest location, and the food is usually **high in calories and can be obtained quickly**.
 
+![Observation IMG](https://github.com/UQdeco3500/Starfield-/blob/main/Observation%20photos.png)
+
 ## 3.3 Questionnaire 
 New questionnaire link: https://docs.google.com/document/d/178OqB_iaGiPVYSksqZTW0SFpVYtvlydRg7dlK62vR5E/edit?usp=sharing
 
