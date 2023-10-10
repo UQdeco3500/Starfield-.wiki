@@ -85,6 +85,8 @@ l) Do you monitor your blood sugar levels during your workday?
 
 m) Do you have friends in the same profession with similar health conditions? What are their views on purchasing diabetes-friendly food during break times? Do they face similar dining challenges as you do? 
 
+Transcript:
+https://docs.google.com/document/d/18qNyXapl4RMugyuRGw8t8SBjebNK4A-7-WC6bHjDaBY/edit?usp=sharing
 
 ## 3.5 Persona
 
