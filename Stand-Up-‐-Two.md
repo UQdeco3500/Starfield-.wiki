@@ -90,6 +90,17 @@ https://docs.google.com/document/d/18qNyXapl4RMugyuRGw8t8SBjebNK4A-7-WC6bHjDaBY/
 
 ## 3.5 Persona
 
+By creating user profiles, we can gain a better understanding of the target users' needs and priorities, enabling us to design an application that meets their requirements and provides valuable features and content. This helps ensure that our app can better align with user expectations.
+
+Our user profiles will encompass the following aspects:
+
+* Basic demographic information of the audience.
+* Current health status.
+* Goals and needs of the audience.
+* Pertinent challenges related to dietary requirements during work.
+* Proficiency in and preferences for using mobile devices.
+* Anticipated expectations.
+
 https://docs.google.com/document/d/14sQTGOMd5oc4truCJwWF1UingB6s5zv7rrLKpItt6VE/edit?usp=sharing
 
 ## 3.6 low-fidelity prototype
