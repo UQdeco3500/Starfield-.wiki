@@ -4,6 +4,7 @@ Reflection from stand-up one：
 * With a more refined target audience, your team is able to create an app that is both more targeted and more distinct compared to similar products in the same category.
 
 * In terms of its functionality, the application lacks distinctiveness. (From a user perspective: Why should I use your app instead of other similar apps?)
+
 During the initial stages of Stand-Up One, our team realized the need for more in-depth consideration. We intend to do this by refining our approach to audience targeting, which will result in a greater level of specificity, and identifying the unique features of our app that will appeal to this particular audience. Due to this, Stand-Up One will be adjusted and improved, which will form the basis for Stand-Up Two.
 
 ## 3.2 Observation method
