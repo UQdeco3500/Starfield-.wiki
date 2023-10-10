@@ -90,6 +90,7 @@ https://docs.google.com/document/d/18qNyXapl4RMugyuRGw8t8SBjebNK4A-7-WC6bHjDaBY/
 
 ## 3.5 Persona
 
+https://docs.google.com/document/d/14sQTGOMd5oc4truCJwWF1UingB6s5zv7rrLKpItt6VE/edit?usp=sharing
 
 ## 3.6 low-fidelity prototype
 ![low-fidelity prototype](https://github.com/UQdeco3500/Starfield-/blob/main/low2.0.png)
