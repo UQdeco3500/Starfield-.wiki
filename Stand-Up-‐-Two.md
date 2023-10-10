@@ -74,25 +74,34 @@ The interview questions were as follows:
 6. What do you think needs to be improved?
 
 **## User1**
+
 **Observation**
+
 * He browsed and manipulated each screen. When he got to the payment page after selecting his food, it did not show the delivery time. He thought it was taking too long and returned to the map screen to make a new selection.
 * Still confused about some of the app's features
 
 **Interview**
+
 How was your first experience with the app?
 General experience, it was a hassle to go back to the map to re-select on the payment page.
+
 Did you experience any difficulties in using the app? Please describe the difficulties.
 Payment options are too few; could have designed multiple payment options.
+
 What important features or content do you feel is missing?
 The ability to return to the home page and the links between pages could be smoother.
+
 Do you think this app is of real value to you?
 Yes, the work day is exhausting, and this saves me time to eat healthy food outside of the vicinity of the site.
+
 Do you think you will stick with the app? Why or why not?
 Yes, because it helps save time buying food out, and the food is healthier.
+
 What do you think are the areas for improvement?
 I think there is a lack of personalisation for the user to recommend some foods based on previous choices
 
 **## User2**
+
 **Observation**
 * Asked some questions about taboos
 * Confused about sugar alerts
