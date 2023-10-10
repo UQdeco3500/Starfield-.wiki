@@ -16,36 +16,37 @@ Conducted three days of observation, including behavior, work status, interactio
 **Day Three:** Team members chose another construction site to observe on day three, which was in the vicinity of a pedestrian mall with a large number of convenience stores and shopping centers around it, as well as a concentration of people. When we arrived at the site at 8:00 a.m., workers redecorated and remodeled a storefront. They were tasked with painting walls and window installation. **Strain and fatigue** were clearly observed as they lifted and pushed heavy objects. The construction workers in this area did not work continuously at high intensity; they would become slightly tired after about 40 minutes and then sit in the corner of the room to rest. During lunchtime, some of the workers practically carried their own lunches. In contrast, the other group of workers chose the nearest convenience store, where they purchased some high-calorie food and desserts and brought the food back to the construction site for consumption.
 
 ### 3.2.4 Analysis
-After three days of observation, we found that the construction workers in Brisbane city performed intense physical labor for long periods. Due to the high physical expenditure, they often showed a state of fatigue. In addition, due to **shorter breaks**, they choose to eat at the nearest location, and the food is usually **high in calories and can be obtained quickly**.
+After three days of observation, we found that the construction workers in Brisbane City performed intense physical labour for long periods. Due to the high physical expenditure, they often showed a state of fatigue. In addition, due to **shorter breaks**, they choose to eat at the nearest location, and the food is usually **high in calories and can be obtained quickly**.
 
 ![Observation IMG](https://github.com/UQdeco3500/Starfield-/blob/main/Observation%20photos.png)
 
 ## 3.3 Questionnaire 
-Questionaire 2 link:         https://docs.google.com/document/d/178OqB_iaGiPVYSksqZTW0SFpVYtvlydRg7dlK62vR5E/edit?usp=sharing.
+Questionnaire 2 link:         https://docs.google.com/document/d/178OqB_iaGiPVYSksqZTW0SFpVYtvlydRg7dlK62vR5E/edit?usp=sharing.
 
-Questionaire 2 results link  https://docs.google.com/spreadsheets/d/10GUOGmozT7eJbR79pwV_CzdjftlrVV6K-o-84cHda4M/edit?usp=sharing.
+Questionnaire 2 results link  https://docs.google.com/spreadsheets/d/10GUOGmozT7eJbR79pwV_CzdjftlrVV6K-o-84cHda4M/edit?usp=sharing.
+According to observation results, the new questionnaire focuses on the construction workers working in urban areas (Brisbane City). Due to the 2032 Olympic Games in Brisbane, We can find many construction places around the city.
 
 **User issues:**
 Fixed Work Location and Timing: 90% of respondents work at fixed locations and times, which may mean they have limited flexibility in their daily dietary choices.
 
-**Excessive Sugar Intake:** Approximately 75% of respondents consume more than 3 servings of sweets/beverages daily. This is a clear unhealthy dietary behavior, especially for those in the pre-diabetic stage.
+**Excessive Sugar Intake:** Approximately 75% of respondents consume more than three servings of sweets/beverages daily. This is a clearly unhealthy dietary behaviour, especially for pre-diabetic patients.
 
 **Understanding of Healthy Eating:** 30% of the respondents have some knowledge about healthy eating, but 70% either have inadequate knowledge or none at all. This indicates a need for education and dissemination of information.
 
-**Presence of Diabetic Workers:** There's a small percentage of construction workers who are diabetic. Our survey indicates that these users are in the early stages of diabetes, hence there's an opportunity to deeply understand their issues and how to assist them.
+**Presence of Diabetic Workers:** A small percentage of construction workers are diabetic. Our survey indicates that these users are in the early stages of diabetes. Hence, there's an opportunity to understand their issues and how to assist them deeply.
 
-**Willingness to Change Diet:** Despite many having unhealthy eating habits, only 30% expressed the desire to change. This might mean they're either unaware of how their dietary habits affect their health, or they can't find an appropriate method or motivation to change.
+**Willingness to Change Diet:** Despite many having unhealthy eating habits, only 30% expressed the desire to change. This might mean they're either unaware of how their dietary habits affect their health or can't find an appropriate method or motivation to change.
 
 **Insights:**
 **Healthy Eating Education:** There's a significant opportunity and demand to educate workers about healthy eating. It's essential to help them understand the importance of a balanced diet and the risks of excessive sugar intake.
 
 **Provide Healthy Food Options:** Considering most respondents work at fixed locations and timings, offering them healthy, convenient, and reasonably priced food options would be valuable.
 
-**Motivation and Encouragement:** Encouraging and motivating workers to change their dietary habits, such as offering discounts on healthy foods or hosting healthy eating challenges can be effective.
+**Motivation and Encouragement:** Encouraging and motivating workers to change their dietary habits, such as offering discounts on healthy foods or hosting healthy eating challenges, can be compelling.
 
-**Tracking and Feedback:** Designing app features to help workers track their eating habits, providing real-time feedback and recommendations can enhance their awareness about healthy eating.
+**Tracking and Feedback:** Designing app features to help workers track their eating habits and providing real-time feedback and recommendations can enhance their awareness about healthy eating.
 
-**Focus on Special Needs:** With 3 respondents in the pre-diabetic stage, there's a need for specific dietary advice and monitoring functions to help this group prevent further progression of diabetes.
+**Focus on Special Needs:** With three respondents in the pre-diabetic stage, there's a need for specific dietary advice and monitoring functions to help this group prevent further progression of diabetes.
 
 
 ## 3.4 Interview
@@ -63,7 +64,7 @@ Fixed Work Location and Timing: 90% of respondents work at fixed locations and t
 ## 3.8 Medium fidelity prototype
 ![Medium fidelity prototype](https://github.com/UQdeco3500/Starfield-/blob/main/Medium%20fidelity%20prototype%202.0.png)
 
-## 3.9 High fidelity prototype
+## 3.9 High-fidelity prototype
 [High fidelity prototype](https://www.figma.com/proto/5kZ5GUSsLiUebwwOCuTk4X/Untitled?page-id=0%3A1&type=design&node-id=21-226&viewport=-92%2C159%2C0.19&t=jLhAJSehmMvwHAkr-1&scaling=scale-down&starting-point-node-id=16%3A2&show-proto-sidebar=1&mode=design)
 
 
