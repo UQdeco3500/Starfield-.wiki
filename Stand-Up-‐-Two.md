@@ -57,6 +57,33 @@ Fixed Work Location and Timing: 90% of respondents work at fixed locations and t
 
 
 ## 3.4 Interview
+Through a questionnaire, we collected information about diabetic construction workers and asked some of them for basic information and their willingness to be interviewed. Here is the list of content respondents:
+
+a) What is your typical work schedule like?
+
+b) Are you usually based in Brisbane city or are you frequently required to move between locations? 
+
+c) Do you have any specific work requirements or limitations, such as prolonged standing, climbing stairs, or engaging in heavy physical labor? 
+
+d) During the course of your workday, what are the dining challenges you face, and is it possible for you to consistently have meals on time? 
+
+e) Where do you usually look for food options? Is it easy to find stores or restaurants? 
+
+f) Do you have any dietary restrictions or preferences, such as a need for low-sugar, low-salt, or low-carbohydrate foods? 
+
+g) Do you need to eat regularly or control your diet to manage your blood sugar levels?
+
+h)  During work, do you need to leave the workplace to find food? Does this pose any inconvenience, and if so, what is it? 
+
+i) Do you use any mobile applications to assist with your dietary needs? Which applications do you find most helpful and frustrating? 
+
+j) What improvements or additional features do you think would enhance the user experience of these applications? 
+
+k) When selecting food, do you consider nutritional information like calories, carbohydrates, protein, and fat content for better diabetes management? 
+
+l) Do you monitor your blood sugar levels during your workday? 
+
+m) Do you have friends in the same profession with similar health conditions? What are their views on purchasing diabetes-friendly food during break times? Do they face similar dining challenges as you do? 
 
 
 ## 3.5 Persona
