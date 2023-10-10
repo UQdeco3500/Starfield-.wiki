@@ -28,7 +28,7 @@ New questionnaire link: https://docs.google.com/document/d/178OqB_iaGiPVYSksqZTW
 
 
 ## 3.6 low-fidelity prototype
-
+![low-fidelity prototype](https://github.com/UQdeco3500/Starfield-/blob/main/low2.0.png)
 
 ## 3.7 Usability Testing
 
