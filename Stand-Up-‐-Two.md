@@ -34,7 +34,7 @@ New questionnaire link: https://docs.google.com/document/d/178OqB_iaGiPVYSksqZTW
 
 
 ## 3.8 Medium fidelity prototype
-
+![Medium fidelity prototype](https://github.com/UQdeco3500/Starfield-/blob/main/Medium%20fidelity%20prototype%202.0.png)
 
 ## 3.9 High fidelity prototype
 
