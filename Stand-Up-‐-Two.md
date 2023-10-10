@@ -60,6 +60,78 @@ Fixed Work Location and Timing: 90% of respondents work at fixed locations and t
 ![low-fidelity prototype](https://github.com/UQdeco3500/Starfield-/blob/main/low2.0.png)
 
 ## 3.7 Usability Testing
+The team created paper-based, low-fidelity prototypes for user testing, with the primary purpose of confirming the feasibility of the project and its functionality so that improvements could be made to the project application and functionality during the design of the medium-fidelity prototypes.
+The main process of testing includes introduction, observation and interviews:
+Users are given a brief introduction to the application to help them understand the purpose for which the application was built.
+The users were recorded and observed for potential problems during the testing process.
+Interviews were conducted to understand their real experiences and feedback during testing.
+The interview questions were as follows:
+1. How was your first experience with the application?
+2. Did you encounter any difficulties during the process? Please describe the difficulties
+3. What important features or content did you feel was missing?
+4. Do you think this app is of real value to you?
+5. Do you think you will stick with the app? Why or why not?
+6. What do you think needs to be improved?
+
+**## User1**
+**Observation**
+* He browsed and manipulated each screen. When he got to the payment page after selecting his food, it did not show the delivery time. He thought it was taking too long and returned to the map screen to make a new selection.
+* Still confused about some of the app's features
+
+**Interview**
+How was your first experience with the app?
+General experience, it was a hassle to go back to the map to re-select on the payment page.
+Did you experience any difficulties in using the app? Please describe the difficulties.
+Payment options are too few; could have designed multiple payment options.
+What important features or content do you feel is missing?
+The ability to return to the home page and the links between pages could be smoother.
+Do you think this app is of real value to you?
+Yes, the work day is exhausting, and this saves me time to eat healthy food outside of the vicinity of the site.
+Do you think you will stick with the app? Why or why not?
+Yes, because it helps save time buying food out, and the food is healthier.
+What do you think are the areas for improvement?
+I think there is a lack of personalisation for the user to recommend some foods based on previous choices
+
+**## User2**
+**Observation**
+* Asked some questions about taboos
+* Confused about sugar alerts
+
+**Interview**
+How was your first experience with the app?
+Experience was okay
+Did you experience any difficulties in using the app? Please describe the difficulties.
+I'm a vegetarian, so I spend much time choosing foods
+What important features or content do you feel is missing?
+Missing an option for religion or personal eating habits, missing the option to avoid food.
+Do you think this app is of real value to you?
+Yes, because it helps me monitor my sugar intake.
+Do you think you will stick with the app? Why or why not?
+Yes, because diet impacts diabetes and I can see how much sugar is in my food so I can control my diabetes.
+What do you think needs to be improved?
+The visualisation of the sugar values needs to be more explicit. Some visuals could be added.
+
+
+**## User3**
+
+**Observation**
+* Spent a lot of time on food choices
+* Going back to the map from the cart to relocate required clicking all the way back to the previous page.
+
+**Interview**
+How was your first experience with the app?
+Average experience
+Did you experience any difficulties in using the app? Please describe the difficulties
+It took me a long time to go back to the map from the shopping cart, and the only way to jump pages was to go back to the previous page.
+What important features or content do you feel is missing?
+Some knowledge about sugar intake and diabetic contraindications is missing.
+Do you think this app is of real value to you?
+Not really at the moment
+Do you think you will stick with the app? Why or why not?
+Not at the moment, because I am afraid to choose this food due to my lack of knowledge about diabetes and diet.
+What do you think needs to be improved?
+Considering the long-term use of the app also needs to consider how to incentivise the user to use it rather than simply presenting it actively.
+
 
 
 ## 3.8 Medium fidelity prototype
