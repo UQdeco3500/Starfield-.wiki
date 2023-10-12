@@ -106,7 +106,7 @@ https://docs.google.com/document/d/14sQTGOMd5oc4truCJwWF1UingB6s5zv7rrLKpItt6VE/
 ## 3.6 low-fidelity prototype
 ![low-fidelity prototype](https://github.com/UQdeco3500/Starfield-/blob/main/low2.0.png)
 
-## 3.7 Usability Testing
+## 3.7 Usability Testing 9/10/2023
 The team created paper-based, low-fidelity prototypes for user testing, with the primary purpose of confirming the feasibility of the project and its functionality so that improvements could be made to the project application and functionality during the design of the medium-fidelity prototypes.
 The main process of testing includes introduction, observation and interviews:
 Users are given a brief introduction to the application to help them understand the purpose for which the application was built.
@@ -204,6 +204,11 @@ Considering the long-term use of the app also needs to consider how to incentivi
 
 ## 3.8 Medium fidelity prototype
 ![Medium fidelity prototype](https://github.com/UQdeco3500/Starfield-/blob/main/Medium%20fidelity%20prototype%202.0.png)
+
+
+## 3.9 Usability Testing 12/10/2023
+
+
 
 ## 3.9 High-fidelity prototype
 [High fidelity prototype](https://www.figma.com/proto/5kZ5GUSsLiUebwwOCuTk4X/Untitled?page-id=0%3A1&type=design&node-id=21-226&viewport=-92%2C159%2C0.19&t=jLhAJSehmMvwHAkr-1&scaling=scale-down&starting-point-node-id=16%3A2&show-proto-sidebar=1&mode=design)
