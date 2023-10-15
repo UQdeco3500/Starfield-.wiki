@@ -236,7 +236,7 @@ The first user test was designed to confirm the viability and interactivity of t
 7. The navigation bar lacks interactive visibility.
 
 ## 3.7.3 Medium fidelity prototype 2.0
-[Medium fidelity prototype 2.0](https://github.com/UQdeco3500/Starfield-/blob/main/Medium%20fidelity%20prototype%203.0.png)
+![Medium fidelity prototype 2.0](https://github.com/UQdeco3500/Starfield-/blob/main/Medium%20fidelity%20prototype%203.0.png)
 
 ## 3.8 High-fidelity prototype
 [High fidelity prototype](https://www.figma.com/proto/5kZ5GUSsLiUebwwOCuTk4X/Untitled?page-id=0%3A1&type=design&node-id=21-226&viewport=-92%2C159%2C0.19&t=jLhAJSehmMvwHAkr-1&scaling=scale-down&starting-point-node-id=16%3A2&show-proto-sidebar=1&mode=design)
