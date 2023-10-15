@@ -207,7 +207,33 @@ Considering the long-term use of the app also needs to consider how to incentivi
 
 
 ## 3.9 Usability Testing 12/10/2023
+The first user test was designed to confirm the viability and interactivity of the application, and based on the results and feedback, we created new elements and features and enhanced the interactivity. After the iteration, the second user test was conducted; this time, we focused on the details of the functionality and explored deeper mobile extensions.
 
+**Tasks:**
+1. select appropriate food combinations and place an order
+2. read a health factsheet.
+3. view a copy of food specific information (glycemic index)
+
+**Methods (Think aloud):**
+1. The recorder observes and records the whole process
+2. The participant describes the process as they perform it
+3. After completing the test, a feedback questionnaire was completed
+
+**Questionnaire:**
+1. what improvements could be made to enable users to enhance their experience and access information more efficiently?
+2. what features strike you as inadequate or needing to be fixed?
+3. which would entice you to use them repeatedly?
+4. is the glycemic indicator bar after adding food easy to read? How could it be improved?
+5. what would make it difficult for you to read?
+
+**Results:**
+1. the glycemic index of each food should be easily observable.
+2. the order page needs the name of the food.
+3. the search bar needs to be represented by text or images.
+4. there is a leaderboard feature, but it was not found in the test.
+5. Food should be able to be added to the favorites menu for quick selection by regular users.
+6. The "day" in the offer's progress can be easily misinterpreted.
+7. The navigation bar lacks interactive visibility.
 
 
 ## 3.9 High-fidelity prototype
