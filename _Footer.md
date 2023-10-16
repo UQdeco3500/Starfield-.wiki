@@ -5,3 +5,4 @@
 # 5. Ongoing documentation of work
 # 6. Prototype
 # 7. Design process overview
+# 8. Exhibit
