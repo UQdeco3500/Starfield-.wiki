@@ -1,4 +1,4 @@
-# 1. Design Proposal
+# 1. [Design Proposal](https://github.com/UQdeco3500/Starfield-/wiki/1.Design-proposal)
 Link: https://github.com/UQdeco3500/Starfield-/wiki/Design-proposal
 # 2. Ethical consideration
 Link: https://github.com/UQdeco3500/Starfield-/wiki/Ethical-consideration
