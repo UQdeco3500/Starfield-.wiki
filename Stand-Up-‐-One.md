@@ -1,4 +1,3 @@
-# 2. Stand-up One
 ## 2.1 Research Methods
 ### (1). Observation
 [observation result](https://docs.google.com/document/d/1KDHs3e4W40EwNhKoeRBbLH6K8R6AQgGtEYfNEDLekKY/edit?usp=sharing)
