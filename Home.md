@@ -60,10 +60,14 @@ Feedback from the second usability test:
 Iterative solution: Enhance the visual effect of the progress bar.
 - The glycemic index is in the reasonable range: the progress bar is green and shows a smiley face;
 - Mildly over the limit: the progress bar is yellow and displays a bland emoticon;
-- Severely over the limit: the progress bar is red and displays an angry expression;
+- Severely over the limit: the progress bar is red and displays an angry expression; 
+[Visualization of the glycemic index](https://github.com/UQdeco3500/Starfield-/blob/85a4dfecbaeffa4545bc28121995f66440270417/Visualization%20of%20the%20glycemic%20index.png)
 
 In addition to clicking to view the food information, the small icon also displays the name, glycemic index, and current food price.
-In addition, we have introduced an incentive mechanism where users can get an exclusive coupon for placing an order after clocking in for six consecutive days.
+[Food Recommendations 3.0](https://github.com/UQdeco3500/Starfield-/blob/85a4dfecbaeffa4545bc28121995f66440270417/Food%20Recommendations%203.0.png)
+
+We have introduced an incentive mechanism where users can get an exclusive coupon for placing an order after clocking in for six consecutive days.
+[Coupon](https://github.com/UQdeco3500/Starfield-/blob/ec554a4633c3318a05efaf72c209a1f586b41c73/Coupon.png)
 
 
 # Contribution
