@@ -2,6 +2,9 @@ Welcome to the Starfield- wiki!
 
 # Promotional Material
 
+## Poster
+## Trifold
+
 # Prototype
 
 # Operating Instructions
