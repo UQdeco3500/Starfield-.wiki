@@ -42,6 +42,16 @@ User test feedback: Visualizing the guidelines could be more precise, making it 
 
 Iterative solution: a route navigation feature was added, where the selected restaurant would display a different color to provide visual guidance. [Map Guide 2.0](https://github.com/UQdeco3500/Starfield-/blob/a72bb27bd7c985620b23f2ff0704d423cd5eef4f/Map%20Guide%202.0.png)
 
+**Design Opportunity 2: Construction workers have short lunch breaks, take time to select food, and have requirements for the glycemic content of the food.**
+
+Design solution: The design randomly suggests suitable food combinations to the user, and the user can click "Refresh" to get a new food set.[Food Recommendations 1.0](https://github.com/UQdeco3500/Starfield-/blob/94b14dfac8f534d160b52166cb4c96c96fbd4d4a/Food%20Recommendations%201.0.png)
+
+
+Feedback from the first usability test: the random refresh feature will make users more difficult to choose; the information about the food is complex to view.
+
+Iteration 1: Eliminate the food refresh function. Added a daily recommended menu bar, which will shelve the right food according to its popularity, and users can check the restaurant menu to pick it. When the user drags the food to the cart, there will be a numerical progress bar to visualize the food's glycemic index. Users can drag and drop foods to add or remove them at will. In addition, users can click on the food to view specific ingredients and data. [Food Recommendations 2.0](https://github.com/UQdeco3500/Starfield-/blob/94b14dfac8f534d160b52166cb4c96c96fbd4d4a/Food%20Recommendations%202.0.png)
+
+
 
 # Contribution
 
