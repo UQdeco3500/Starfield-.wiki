@@ -31,7 +31,8 @@ Construction workers with diabetes in Brisbane city
 
 # Design Process
 **Design Opportunity 1: The target group is unfamiliar with the restaurants and food in the neighborhood due to frequent changes in their workplace**
-<br>
+
+
 Design Solution: Utilize the map and filtering function to provide guidance to users. Users can use the map to find restaurants and food in the neighborhood that are suitable for diabetic construction workers.
 [Map Guide 1.0](https://github.com/UQdeco3500/Starfield-/blob/f39f5c58c48fcf662e000c2cb6a5109158da1b2f/Map%20Guide%201.0.png)
 
