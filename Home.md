@@ -34,7 +34,9 @@ Construction workers with diabetes in Brisbane city
 <br>
 Design Solution: Utilize the map and filtering function to provide guidance to users. Users can use the map to find restaurants and food in the neighborhood that are suitable for diabetic construction workers.
 [Map Guide 1.0](https://github.com/UQdeco3500/Starfield-/blob/f39f5c58c48fcf662e000c2cb6a5109158da1b2f/Map%20Guide%201.0.png)
+
 User test feedback: Visualizing the guidelines could be more precise, making it difficult for users to get more practical information.
+
 Iterative solution: a route navigation feature was added, where the selected restaurant would display a different color to provide visual guidance. [Map Guide 2.0](https://github.com/UQdeco3500/Starfield-/blob/a72bb27bd7c985620b23f2ff0704d423cd5eef4f/Map%20Guide%202.0.png)
 
 
