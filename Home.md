@@ -22,6 +22,10 @@ Welcome to the Starfield- wiki!
 - ## [Flow chart](https://github.com/UQdeco3500/Starfield-/blob/467ef3accf000371eb100f2740bf3d9c7da8c8ca/Flowchart.PNG)
 
 # Domain & Problem Space
+**Problem space:**
+Difficulties in food choices in construction workers with diabetes when faced with job changes.
+**Target group:**
+Construction workers with diabetes in Brisbane city
 
 # Research Methods
 
