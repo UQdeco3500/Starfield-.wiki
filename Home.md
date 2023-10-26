@@ -2,7 +2,7 @@ Welcome to the Starfield- wiki!
 
 # Promotional Material
 
-- ##  <h1 style="color: white;">Poster</h1>
+- ##  %white%Poster
 - ##  Trifold
 
 # Prototype
