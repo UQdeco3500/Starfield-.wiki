@@ -52,6 +52,18 @@ Feedback from the first usability test: the random refresh feature will make use
 Iteration 1: Eliminate the food refresh function. Added a daily recommended menu bar, which will shelve the right food according to its popularity, and users can check the restaurant menu to pick it. When the user drags the food to the cart, there will be a numerical progress bar to visualize the food's glycemic index. Users can drag and drop foods to add or remove them at will. In addition, users can click on the food to view specific ingredients and data. [Food Recommendations 2.0](https://github.com/UQdeco3500/Starfield-/blob/94b14dfac8f534d160b52166cb4c96c96fbd4d4a/Food%20Recommendations%202.0.png)
 
 
+Feedback from the second usability test:
+-The numerical progress bar cannot visualize the current sugar content.
+-Users can only view the specific information about the food by clicking on the food icon.
+-Once users know enough about the food around them through the app, they may not need to continue using it.
+
+Iterative solution: Enhance the visual effect of the progress bar.
+-The glycemic index is in the reasonable range: the progress bar is green and shows a smiley face;
+-Mildly over the limit: the progress bar is yellow and displays a bland emoticon;
+-Severely over the limit: the progress bar is red and displays an angry expression;
+In addition to clicking to view the food information, the small icon also displays the name, glycemic index, and current food price.
+In addition, we have introduced an incentive mechanism where users can get an exclusive coupon for placing an order after clocking in for six consecutive days.
+
 
 # Contribution
 
