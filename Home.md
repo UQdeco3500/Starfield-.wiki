@@ -61,6 +61,7 @@ Iterative solution: Enhance the visual effect of the progress bar.
 - The glycemic index is in the reasonable range: the progress bar is green and shows a smiley face;
 - Mildly over the limit: the progress bar is yellow and displays a bland emoticon;
 - Severely over the limit: the progress bar is red and displays an angry expression;
+
 In addition to clicking to view the food information, the small icon also displays the name, glycemic index, and current food price.
 In addition, we have introduced an incentive mechanism where users can get an exclusive coupon for placing an order after clocking in for six consecutive days.
 
