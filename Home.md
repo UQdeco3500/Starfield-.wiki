@@ -19,7 +19,7 @@ Welcome to the Starfield- wiki!
 
 - ## [Operating Instructions](https://github.com/UQdeco3500/Starfield-/wiki/8.-Operating-Instructions)
       
--## [flow chart](https://github.com/UQdeco3500/Starfield-/blob/467ef3accf000371eb100f2740bf3d9c7da8c8ca/Flowchart.PNG)
+- ## [flow chart](https://github.com/UQdeco3500/Starfield-/blob/467ef3accf000371eb100f2740bf3d9c7da8c8ca/Flowchart.PNG)
 
 # Domain & Problem Space
 
