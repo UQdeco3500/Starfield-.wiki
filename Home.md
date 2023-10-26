@@ -35,7 +35,8 @@ Since 2000, the number of Australians with diabetes has tripled to 1.3 million, 
 
 **Observation**
 
-To determine if the literature content could apply to our potential user group, we selected Brisbane City Center as the location for our observation sample. As the 2032 Olympics will be held in Brisbane soon, the City has a lot of new construction and renovation works, enabling us to obtain user samples more efficiently. We observed several construction sites during the midday hours and found that there were indeed a large number of workers as well as restaurants around the areas. They were tired from long hours of intense physical effort and short lunch breaks, and some chose high-calorie foods. [Observation method of recording](https://github.com/UQdeco3500/Starfield-/blob/4eac431b16b63482e5b1a36f0f42168c5a51d866/Observation%20method%20of%20recording.png)
+To determine if the literature content could apply to our potential user group, we selected Brisbane City Center as the location for our observation sample. As the 2032 Olympics will be held in Brisbane soon, the City has a lot of new construction and renovation works, enabling us to obtain user samples more efficiently. We observed several construction sites during the midday hours and found that there were indeed a large number of workers as well as restaurants around the areas. They were tired from long hours of intense physical effort and short lunch breaks, and some chose high-calorie foods. 
+[Observation method of recording](https://github.com/UQdeco3500/Starfield-/blob/4eac431b16b63482e5b1a36f0f42168c5a51d866/Observation%20method%20of%20recording.png)
 
 **Questionnaire**
 
