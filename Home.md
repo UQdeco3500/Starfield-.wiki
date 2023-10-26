@@ -53,14 +53,14 @@ Iteration 1: Eliminate the food refresh function. Added a daily recommended menu
 
 
 Feedback from the second usability test:
--The numerical progress bar cannot visualize the current sugar content.
--Users can only view the specific information about the food by clicking on the food icon.
--Once users know enough about the food around them through the app, they may not need to continue using it.
+- The numerical progress bar cannot visualize the current sugar content.
+- Users can only view the specific information about the food by clicking on the food icon.
+- Once users know enough about the food around them through the app, they may not need to continue using it.
 
 Iterative solution: Enhance the visual effect of the progress bar.
--The glycemic index is in the reasonable range: the progress bar is green and shows a smiley face;
--Mildly over the limit: the progress bar is yellow and displays a bland emoticon;
--Severely over the limit: the progress bar is red and displays an angry expression;
+- The glycemic index is in the reasonable range: the progress bar is green and shows a smiley face;
+- Mildly over the limit: the progress bar is yellow and displays a bland emoticon;
+- Severely over the limit: the progress bar is red and displays an angry expression;
 In addition to clicking to view the food information, the small icon also displays the name, glycemic index, and current food price.
 In addition, we have introduced an incentive mechanism where users can get an exclusive coupon for placing an order after clocking in for six consecutive days.
 
