@@ -17,7 +17,7 @@ Welcome to the Starfield- wiki!
 
 - ## [High Fidelity Prototyping](https://www.figma.com/proto/5kZ5GUSsLiUebwwOCuTk4X/Untitled?page-id=0%3A1&type=design&node-id=21-212&viewport=-167%2C-317%2C0.58&t=5gtptKYuGCbzriIw-1&scaling=scale-down&starting-point-node-id=32%3A389&mode=design)
 
-# Operating Instructions
+- ## <a href="#text">Operating Instructions</a>
 
 # flow chart
 
