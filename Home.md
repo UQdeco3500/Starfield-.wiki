@@ -47,7 +47,7 @@ The primary purpose of the questionnaire was to obtain the following information
 (5) Willingness to improve their health through diet.
 After analyzing the data obtained, it was found that a small percentage of construction workers have mild diabetes, that breaks usually last between 40 and 60 minutes, and that since they work in the City, they can find a lot of fast food stores and restaurants, which, combined with the distance and breaks, leads to a preference for close proximity and quick access to food (usually fast food).
 
-**Interview **
+**Interview**
 
 Our team obtained basic information and willingness to interview construction workers through questionnaires. A small number of construction workers do have diabetes and health issues. We can carefully explore the design opportunities based on the diabetic problems of the construction workers. Therefore, we conduct detailed interviews with construction workers who have diabetes:
 1. frequent changes in the workplace resulted in an inability to efficiently learn about stores near the workplace.
