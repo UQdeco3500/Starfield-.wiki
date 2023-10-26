@@ -9,7 +9,9 @@ Welcome to the Starfield- wiki!
 
 # Prototype
 
-- ## [low-fidelity prototype] 
+- ## [Low-fidelity prototype] (https://github.com/UQdeco3500/Starfield-/blob/96aba0c7cc84eeec4239cc91def7489406dac460/low-fidelity%20prototype.png)
+
+- ## [Medium-fidelity prototype] 
 
 
 
