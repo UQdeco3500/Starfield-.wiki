@@ -82,8 +82,13 @@ Iteration solution: Eliminate the design of readership ranking and design the le
 # Contribution
 
 **Jiale Yu:** second observation; low, medium and high fidelity prototyping and iteration; poster design;
+
 **Dongdong Lai:** literature study; two usability tests.
+
 **Anqi Liao:** first observation; interview; front-end development; back-end development.
+
 **Mingkai Liu:** Competitive analysis; Front-end development.
+
 **Ye Liu:** first observation; questionnaire; back-end development.
+
 
