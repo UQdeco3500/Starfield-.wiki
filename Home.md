@@ -69,6 +69,15 @@ In addition to clicking to view the food information, the small icon also displa
 We have introduced an incentive mechanism where users can get an exclusive coupon for placing an order after clocking in for six consecutive days.
 [Coupon](https://github.com/UQdeco3500/Starfield-/blob/ec554a4633c3318a05efaf72c209a1f586b41c73/Coupon.png)
 
+**Design Opportunity 3: Willingness to learn about health to improve physical condition**
+
+Design solution: We designed the reading board function, which allows users to view articles on managing diabetes management and rate the applicability of the articles. In addition, to enhance user stickiness, we designed a board to show the reading ranking of other users.
+[Reading column and Leader board 1.0](https://github.com/UQdeco3500/Starfield-/blob/524145a918a9b01a8d02de822c37eaabb224aa33/Reading%20column%20and%20Leader%20board%201.0.png)
+
+Usability testing feedback: The board's design may offend users' privacy.
+
+Iteration solution: Eliminate the design of readership ranking and design the leader board as a ranking of popular food in the neighborhood to provide user reference.[Leader board 2.0](https://github.com/UQdeco3500/Starfield-/blob/524145a918a9b01a8d02de822c37eaabb224aa33/Leader%20board%202.0.png)
+
 
 # Contribution
 
