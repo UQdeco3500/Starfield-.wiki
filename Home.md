@@ -2,7 +2,7 @@ Welcome to the Starfield- wiki!
 
 # Promotional Material
 
-## Poster
+- Poster
 ## Trifold
 
 # Prototype
