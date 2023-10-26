@@ -13,7 +13,7 @@ Welcome to the Starfield- wiki!
 
 - ## [Medium Fidelity Prototyping1.0 and First Usability Test Feedback](https://github.com/UQdeco3500/Starfield-/blob/96aba0c7cc84eeec4239cc91def7489406dac460/medium%20fidelity%20prototype1.0png.png)
 
-- ## [Medium Fidelity Prototyping2.0 and Second Usability Test Feedback](https://github.com/UQdeco3500/Starfield-/blob/96aba0c7cc84eeec4239cc91def7489406dac460/medium%20fidelity%20prototype2.0.png)
+- ## [Medium Fidelity Prototyping2.0 and Second Usability Test Feedback](https://github.com/UQdeco3500/Starfield-/blob/86bb04e86a2498a3791d812aedf5cca975a76a15/medium%20fidelity%20prototype2.0.png)
 
 # Operating Instructions
 
