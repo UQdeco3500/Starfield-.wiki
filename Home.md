@@ -30,12 +30,15 @@ Construction workers with diabetes in Brisbane city
 # Overview of research methods
 
 **literature survey**
+
 Since 2000, the number of Australians with diabetes has tripled to 1.3 million, with blue-collar workers making up a portion. We continued our research and found that construction workers are at high risk of developing diabetes among blue-collar workers and that diet is one of the factors affecting their health. Construction workers work outdoors for extended periods doing strenuous physical labor, and diabetes can lead to fatigue and reduced fitness.
 
 **Observation**
+
 To determine if the literature content could apply to our potential user group, we selected Brisbane City Center as the location for our observation sample. As the 2032 Olympics will be held in Brisbane soon, the City has a lot of new construction and renovation works, enabling us to obtain user samples more efficiently. We observed several construction sites during the midday hours and found that there were indeed a large number of workers as well as restaurants around the areas. They were tired from long hours of intense physical effort and short lunch breaks, and some chose high-calorie foods.
 
 **Questionnaire**
+
 The primary purpose of the questionnaire was to obtain the following information about the City's construction workers related to the problem areas:
 (1) Daily dietary status, preferred food/diet structure of construction workers
 (2) working hours/meal duration, this data allows for confirmation of construction workers' eating habits as well as identification of potential diet-related problems
@@ -45,6 +48,7 @@ The primary purpose of the questionnaire was to obtain the following information
 After analyzing the data obtained, it was found that a small percentage of construction workers have mild diabetes, that breaks usually last between 40 and 60 minutes, and that since they work in the City, they can find a lot of fast food stores and restaurants, which, combined with the distance and breaks, leads to a preference for close proximity and quick access to food (usually fast food).
 
 **Interview **
+
 Our team obtained basic information and willingness to interview construction workers through questionnaires. A small number of construction workers do have diabetes and health issues. We can carefully explore the design opportunities based on the diabetic problems of the construction workers. Therefore, we conduct detailed interviews with construction workers who have diabetes:
 1. frequent changes in the workplace resulted in an inability to efficiently learn about stores near the workplace.
 2. building location influences choices, e.g., most restaurants in the city neighborhood are fine dining, and the variety of restaurants is unsuitable for this population.
